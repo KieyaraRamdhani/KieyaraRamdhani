@@ -29,9 +29,7 @@ I'm a BSc Information Technology student and junior developer exploring software
 | [AI Developer Portfolio](https://github.com/KieyaraRamdhani/ai-developer-portfolio) | Portfolio showcasing development, AI workflows and technical projects. | Public repository |
 | [AI Workflow Drill](https://github.com/KieyaraRamdhani/ai-workflow-drill) | Exploring and comparing AI-assisted front-end workflows, verification and quality. | Experiment |
 | [AI Workflow Audit](https://github.com/KieyaraRamdhani/ai-workflow-audit) | AI fluency workflow audit and setup-phase documentation. | Learning project |
-| CatchAChow | Budget-aware student food planning, grocery comparison and meal ideas. | In development |
-| Richfield Connect | Student-focused campus community platform concept. | Prototype / coursework |
-| Transport Dash | Exploring a responsive global rail/transit dashboard. | In development |
+
 
 <sub>Some projects are ongoing or prototypes. Project descriptions reflect their current intended scope; visit the repositories for implementation details.</sub>
 
