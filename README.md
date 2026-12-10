@@ -16,9 +16,7 @@ I'm a software development enthusiast interested in building applications, explo
 - **Tools:** Git, GitHub, VS Code
 
 ### Projects
-- **Pulse News** – Mobile news application.
-- **CatchAChow** – Student food-saving application.
-- **Richfield Connect** – Student connectivity platform.
+- **Pulse News** – Mobile news application 
 
 ### Connect
 - GitHub: [KieyaraRamdhani](https://github.com/KieyaraRamdhani)
