@@ -11,6 +11,7 @@ I'm a software development enthusiast interested in building applications, explo
 
 ### Projects
 - **TicTacToe** – A C++ Application to play Tic-Tac-Toe
+- **Price_tracker** - A simple Python desktop app built with Tkinter for entering an item and its price in a small GUI window.
 
 ### Connect
 - GitHub: [KieyaraRamdhani](https://github.com/KieyaraRamdhani)
