@@ -10,7 +10,7 @@ I'm a software development enthusiast interested in building applications, explo
 - **Tools:** Git, GitHub, VS Code
 
 ### Projects
-- **Pulse News** – Mobile news application 
+- **TicTacToe** – A C++ Application to play Tic-Tac-Toe
 
 ### Connect
 - GitHub: [KieyaraRamdhani](https://github.com/KieyaraRamdhani)
