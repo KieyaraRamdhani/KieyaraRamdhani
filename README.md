@@ -1,6 +1,6 @@
 # Hi, I'm Kieyara Ramdhani
 
-### Junior Software Engineer | BSc IT Student
+### Junior Software Developer | BSc IT Student
 
 I'm a software development enthusiast interested in building applications, exploring new technologies and solving real-world problems through code.
 
